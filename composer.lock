@@ -4284,16 +4284,16 @@
         },
         {
             "name": "johnbillion/user-switching",
-            "version": "1.12.2",
+            "version": "1.12.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/johnbillion/user-switching.git",
-                "reference": "97e2d56b56d82bd75ea00bffbf832ad883ccae88"
+                "reference": "be398c3ee38e2ad5b7357f63839d89a820a30815"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/johnbillion/user-switching/zipball/97e2d56b56d82bd75ea00bffbf832ad883ccae88",
-                "reference": "97e2d56b56d82bd75ea00bffbf832ad883ccae88",
+                "url": "https://api.github.com/repos/johnbillion/user-switching/zipball/be398c3ee38e2ad5b7357f63839d89a820a30815",
+                "reference": "be398c3ee38e2ad5b7357f63839d89a820a30815",
                 "shasum": ""
             },
             "require": {
@@ -4339,7 +4339,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-08-29T20:40:05+00:00"
+            "time": "2026-11-28T00:41:29+00:00"
         },
         {
             "name": "johnbillion/wp-crontrol",
@@ -12450,16 +12450,16 @@
         },
         {
             "name": "yard/brave-hooks",
-            "version": "v3.5.5",
+            "version": "v3.5.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yardinternet/brave-hooks.git",
-                "reference": "7e2eb9e35f841c44d664f23e9a16e4bc428d107b"
+                "reference": "1c81fff7dce1a61c149344e8bf93758cf11f108c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yardinternet/brave-hooks/zipball/7e2eb9e35f841c44d664f23e9a16e4bc428d107b",
-                "reference": "7e2eb9e35f841c44d664f23e9a16e4bc428d107b",
+                "url": "https://api.github.com/repos/yardinternet/brave-hooks/zipball/1c81fff7dce1a61c149344e8bf93758cf11f108c",
+                "reference": "1c81fff7dce1a61c149344e8bf93758cf11f108c",
                 "shasum": ""
             },
             "require": {
@@ -12505,7 +12505,7 @@
                 "issues": "https://github.com/yardinternet/brave-hooks/issues",
                 "source": "https://github.com/yardinternet/brave-hooks"
             },
-            "time": "2026-11-20T14:37:09+00:00"
+            "time": "2026-11-27T12:02:42+00:00"
         },
         {
             "name": "yard/config-expander",
@@ -12741,16 +12741,16 @@
         },
         {
             "name": "yard/query-block",
-            "version": "v2.0.2",
+            "version": "v2.0.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yardinternet/wp-query-block.git",
-                "reference": "b56b8af504d9b7f21af4e366f15f4720973c2984"
+                "reference": "78c524b2f2747d413398fed75557aace042f1b26"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yardinternet/wp-query-block/zipball/b56b8af504d9b7f21af4e366f15f4720973c2984",
-                "reference": "b56b8af504d9b7f21af4e366f15f4720973c2984",
+                "url": "https://api.github.com/repos/yardinternet/wp-query-block/zipball/78c524b2f2747d413398fed75557aace042f1b26",
+                "reference": "78c524b2f2747d413398fed75557aace042f1b26",
                 "shasum": ""
             },
             "require": {
@@ -12788,9 +12788,9 @@
             "description": "A query block for the Gutenberg editor.",
             "support": {
                 "issues": "https://github.com/yardinternet/wp-query-block/issues",
-                "source": "https://github.com/yardinternet/wp-query-block/tree/v2.0.2"
+                "source": "https://github.com/yardinternet/wp-query-block/tree/v2.0.3"
             },
-            "time": "2026-11-03T14:10:50+00:00"
+            "time": "2026-11-27T09:54:52+00:00"
         },
         {
             "name": "yard/webmanifest",
