@@ -2,7 +2,7 @@
 	@apply pointer-events-none font-(--fa-weight) content-(--fa-icon);
 	--fa-icon: '\f00c';
 	--fa-weight: 300;
-	--fa-font-family: 'Font Awesome 6 Pro';
+	--fa-font-family: var( --fa-family-classic, 'Font Awesome 6 Pro' );
 	font-family: var( --fa-font-family );
 }
 
@@ -151,7 +151,7 @@
 	&[href*='api.whatsapp.com']::after,
 	&[href*='wa.me']::after {
 		@apply order-first;
-		--fa-font-family: 'Font Awesome 6 Brands';
+		--fa-font-family: var( --fa-family-brands, 'Font Awesome 6 Brands' );
 		--fa-icon: '\f232';
 	}
 
