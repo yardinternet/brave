@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "bonny/wordpress-simple-history",
-            "version": "5.37.0",
+            "version": "5.37.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bonny/WordPress-Simple-History.git",
-                "reference": "e2443e9c5affbe7291e1a9aa9449da2437f85ad5"
+                "reference": "80496fac30579c787c9dcaed84c53e18fcd1327e"
             },
             "dist": {
                 "type": "zip",
                 "url": "https://downloads.wordpress.org/plugin/simple-history.zip",
-                "reference": "e2443e9c5affbe7291e1a9aa9449da2437f85ad5"
+                "reference": "80496fac30579c787c9dcaed84c53e18fcd1327e"
             },
             "require": {
                 "jfcherng/php-diff": "^6.16",
@@ -95,7 +95,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-25T19:56:53+00:00"
+            "time": "2026-12-01T06:01:30+00:00"
         },
         {
             "name": "bordoni/phpass",
@@ -1266,16 +1266,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.17.0",
+            "version": "7.17.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "f61ba5ea0a55032a55ddbb72cab7d307c1043654"
+                "reference": "fb9a458ae0be20eb36c5d16fefdf3ee4e303f080"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/f61ba5ea0a55032a55ddbb72cab7d307c1043654",
-                "reference": "f61ba5ea0a55032a55ddbb72cab7d307c1043654",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/fb9a458ae0be20eb36c5d16fefdf3ee4e303f080",
+                "reference": "fb9a458ae0be20eb36c5d16fefdf3ee4e303f080",
                 "shasum": ""
             },
             "require": {
@@ -1374,7 +1374,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.17.0"
+                "source": "https://github.com/guzzle/guzzle/tree/7.17.2"
             },
             "funding": [
                 {
@@ -1390,7 +1390,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-22T16:49:11+00:00"
+            "time": "2026-12-01T23:28:22+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -1683,16 +1683,16 @@
         },
         {
             "name": "illuminate/auth",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/auth.git",
-                "reference": "634d1cbe6abda883fe347b93f3b568ea181358e4"
+                "reference": "f7cf6269c2cecf1d27cdc4814004d83d568dd1e7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/auth/zipball/634d1cbe6abda883fe347b93f3b568ea181358e4",
-                "reference": "634d1cbe6abda883fe347b93f3b568ea181358e4",
+                "url": "https://api.github.com/repos/illuminate/auth/zipball/f7cf6269c2cecf1d27cdc4814004d83d568dd1e7",
+                "reference": "f7cf6269c2cecf1d27cdc4814004d83d568dd1e7",
                 "shasum": ""
             },
             "require": {
@@ -1737,11 +1737,11 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-09-17T15:52:35+00:00"
+            "time": "2026-11-23T14:48:10+00:00"
         },
         {
             "name": "illuminate/bus",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/bus.git",
@@ -1794,7 +1794,7 @@
         },
         {
             "name": "illuminate/cache",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/cache.git",
@@ -1856,7 +1856,7 @@
         },
         {
             "name": "illuminate/collections",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/collections.git",
@@ -1916,7 +1916,7 @@
         },
         {
             "name": "illuminate/conditionable",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/conditionable.git",
@@ -1962,7 +1962,7 @@
         },
         {
             "name": "illuminate/config",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/config.git",
@@ -2010,16 +2010,16 @@
         },
         {
             "name": "illuminate/console",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/console.git",
-                "reference": "bd22ccc215138b5dab9f3a48474f55ba039a0703"
+                "reference": "2879c1e31655370578e1d3dc5d4253ac031e6c1a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/console/zipball/bd22ccc215138b5dab9f3a48474f55ba039a0703",
-                "reference": "bd22ccc215138b5dab9f3a48474f55ba039a0703",
+                "url": "https://api.github.com/repos/illuminate/console/zipball/2879c1e31655370578e1d3dc5d4253ac031e6c1a",
+                "reference": "2879c1e31655370578e1d3dc5d4253ac031e6c1a",
                 "shasum": ""
             },
             "require": {
@@ -2072,11 +2072,11 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-11-06T20:33:08+00:00"
+            "time": "2026-11-24T15:32:10+00:00"
         },
         {
             "name": "illuminate/container",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/container.git",
@@ -2138,7 +2138,7 @@
         },
         {
             "name": "illuminate/contracts",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/contracts.git",
@@ -2186,7 +2186,7 @@
         },
         {
             "name": "illuminate/cookie",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/cookie.git",
@@ -2239,16 +2239,16 @@
         },
         {
             "name": "illuminate/database",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/database.git",
-                "reference": "dd631668878310fee2aa19ca94d4afe2d8b9f81c"
+                "reference": "f4ba4218ad9d328aa66cc0b15de82084e0b84abf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/database/zipball/dd631668878310fee2aa19ca94d4afe2d8b9f81c",
-                "reference": "dd631668878310fee2aa19ca94d4afe2d8b9f81c",
+                "url": "https://api.github.com/repos/illuminate/database/zipball/f4ba4218ad9d328aa66cc0b15de82084e0b84abf",
+                "reference": "f4ba4218ad9d328aa66cc0b15de82084e0b84abf",
                 "shasum": ""
             },
             "require": {
@@ -2308,20 +2308,20 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-11-16T16:09:47+00:00"
+            "time": "2026-11-23T14:31:01+00:00"
         },
         {
             "name": "illuminate/encryption",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/encryption.git",
-                "reference": "a12474102c6ca2e2c2ec4d612bc9fc0d2f0b9f86"
+                "reference": "576e55ccc412a56421c254f590c0657f60b499b9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/encryption/zipball/a12474102c6ca2e2c2ec4d612bc9fc0d2f0b9f86",
-                "reference": "a12474102c6ca2e2c2ec4d612bc9fc0d2f0b9f86",
+                "url": "https://api.github.com/repos/illuminate/encryption/zipball/576e55ccc412a56421c254f590c0657f60b499b9",
+                "reference": "576e55ccc412a56421c254f590c0657f60b499b9",
                 "shasum": ""
             },
             "require": {
@@ -2359,11 +2359,11 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-01-05T21:11:57+00:00"
+            "time": "2026-11-25T14:20:12+00:00"
         },
         {
             "name": "illuminate/events",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/events.git",
@@ -2418,7 +2418,7 @@
         },
         {
             "name": "illuminate/filesystem",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/filesystem.git",
@@ -2485,7 +2485,7 @@
         },
         {
             "name": "illuminate/hashing",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/hashing.git",
@@ -2533,16 +2533,16 @@
         },
         {
             "name": "illuminate/http",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/http.git",
-                "reference": "bb5d354a3b80dcb81f0799d688f76a48febfbe3f"
+                "reference": "9267c0ca691af6d853c16d3deb94f9fcf4e29503"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/http/zipball/bb5d354a3b80dcb81f0799d688f76a48febfbe3f",
-                "reference": "bb5d354a3b80dcb81f0799d688f76a48febfbe3f",
+                "url": "https://api.github.com/repos/illuminate/http/zipball/9267c0ca691af6d853c16d3deb94f9fcf4e29503",
+                "reference": "9267c0ca691af6d853c16d3deb94f9fcf4e29503",
                 "shasum": ""
             },
             "require": {
@@ -2591,11 +2591,11 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-11-17T14:49:19+00:00"
+            "time": "2026-12-01T16:53:23+00:00"
         },
         {
             "name": "illuminate/log",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/log.git",
@@ -2648,7 +2648,7 @@
         },
         {
             "name": "illuminate/macroable",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/macroable.git",
@@ -2694,7 +2694,7 @@
         },
         {
             "name": "illuminate/pagination",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/pagination.git",
@@ -2744,7 +2744,7 @@
         },
         {
             "name": "illuminate/pipeline",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/pipeline.git",
@@ -2796,7 +2796,7 @@
         },
         {
             "name": "illuminate/queue",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/queue.git",
@@ -2863,7 +2863,7 @@
         },
         {
             "name": "illuminate/reflection",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/reflection.git",
@@ -2914,7 +2914,7 @@
         },
         {
             "name": "illuminate/routing",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/routing.git",
@@ -2980,7 +2980,7 @@
         },
         {
             "name": "illuminate/session",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/session.git",
@@ -3037,16 +3037,16 @@
         },
         {
             "name": "illuminate/support",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/support.git",
-                "reference": "ffd7e110a06b200b3828d8433f17029daa95f552"
+                "reference": "53c8aa169e682202ccd473d691eeb6df37dd31c8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/support/zipball/ffd7e110a06b200b3828d8433f17029daa95f552",
-                "reference": "ffd7e110a06b200b3828d8433f17029daa95f552",
+                "url": "https://api.github.com/repos/illuminate/support/zipball/53c8aa169e682202ccd473d691eeb6df37dd31c8",
+                "reference": "53c8aa169e682202ccd473d691eeb6df37dd31c8",
                 "shasum": ""
             },
             "require": {
@@ -3113,11 +3113,11 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-11-10T14:59:47+00:00"
+            "time": "2026-12-01T16:53:23+00:00"
         },
         {
             "name": "illuminate/testing",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/testing.git",
@@ -3177,16 +3177,16 @@
         },
         {
             "name": "illuminate/translation",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/translation.git",
-                "reference": "431ac000adf17a024d6ef3a8131c3c1fa950459f"
+                "reference": "5ebc96c388fda4133eee3dd7898586458cc7d68d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/translation/zipball/431ac000adf17a024d6ef3a8131c3c1fa950459f",
-                "reference": "431ac000adf17a024d6ef3a8131c3c1fa950459f",
+                "url": "https://api.github.com/repos/illuminate/translation/zipball/5ebc96c388fda4133eee3dd7898586458cc7d68d",
+                "reference": "5ebc96c388fda4133eee3dd7898586458cc7d68d",
                 "shasum": ""
             },
             "require": {
@@ -3224,20 +3224,20 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-09-23T13:45:03+00:00"
+            "time": "2026-11-23T14:47:29+00:00"
         },
         {
             "name": "illuminate/validation",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/validation.git",
-                "reference": "2df8f16e8f5fd68d1c2975b8412f716640a11bc5"
+                "reference": "72f8af950b7b6cdf175060ecd2120f79f9fc0ef0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/validation/zipball/2df8f16e8f5fd68d1c2975b8412f716640a11bc5",
-                "reference": "2df8f16e8f5fd68d1c2975b8412f716640a11bc5",
+                "url": "https://api.github.com/repos/illuminate/validation/zipball/72f8af950b7b6cdf175060ecd2120f79f9fc0ef0",
+                "reference": "72f8af950b7b6cdf175060ecd2120f79f9fc0ef0",
                 "shasum": ""
             },
             "require": {
@@ -3287,11 +3287,11 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-11-14T20:00:16+00:00"
+            "time": "2026-12-01T16:51:30+00:00"
         },
         {
             "name": "illuminate/view",
-            "version": "v12.74.0",
+            "version": "v12.75.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/view.git",
@@ -5034,16 +5034,16 @@
         },
         {
             "name": "nesbot/carbon",
-            "version": "3.15.1",
+            "version": "3.15.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CarbonPHP/carbon.git",
-                "reference": "ce0e5636fae7d1e99856eb70cae4c719a284aa08"
+                "reference": "43b160763c066ffa86450b215fde6253e5c866b1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/ce0e5636fae7d1e99856eb70cae4c719a284aa08",
-                "reference": "ce0e5636fae7d1e99856eb70cae4c719a284aa08",
+                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/43b160763c066ffa86450b215fde6253e5c866b1",
+                "reference": "43b160763c066ffa86450b215fde6253e5c866b1",
                 "shasum": ""
             },
             "require": {
@@ -5062,13 +5062,13 @@
             "require-dev": {
                 "doctrine/dbal": "^3.6.3 || ^4.0",
                 "doctrine/orm": "^2.15.2 || ^3.0",
-                "friendsofphp/php-cs-fixer": "^v3.87.1",
-                "kylekatarnls/multi-tester": "^2.5.3",
-                "phpmd/phpmd": "^3.0@dev",
+                "friendsofphp/php-cs-fixer": "^3.95.32",
+                "kylekatarnls/multi-tester": "^2.6.1",
+                "phpmd/phpmd": "^3.0.0",
                 "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan": "^2.1.22",
-                "phpunit/phpunit": "^10.5.53",
-                "squizlabs/php_codesniffer": "^3.13.4 || ^4.0.0"
+                "phpstan/phpstan": "^2.3.7",
+                "phpunit/phpunit": "^10.5.67",
+                "squizlabs/php_codesniffer": "^4.0.4"
             },
             "bin": [
                 "bin/carbon"
@@ -5136,7 +5136,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-25T14:32:48+00:00"
+            "time": "2026-12-02T10:25:43+00:00"
         },
         {
             "name": "nunomaduro/termwind",
@@ -12450,16 +12450,16 @@
         },
         {
             "name": "yard/brave-hooks",
-            "version": "v3.5.6",
+            "version": "v3.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yardinternet/brave-hooks.git",
-                "reference": "1c81fff7dce1a61c149344e8bf93758cf11f108c"
+                "reference": "da641cf9a7be88d43d2732e7ec6bfa055992a37f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yardinternet/brave-hooks/zipball/1c81fff7dce1a61c149344e8bf93758cf11f108c",
-                "reference": "1c81fff7dce1a61c149344e8bf93758cf11f108c",
+                "url": "https://api.github.com/repos/yardinternet/brave-hooks/zipball/da641cf9a7be88d43d2732e7ec6bfa055992a37f",
+                "reference": "da641cf9a7be88d43d2732e7ec6bfa055992a37f",
                 "shasum": ""
             },
             "require": {
@@ -12505,7 +12505,7 @@
                 "issues": "https://github.com/yardinternet/brave-hooks/issues",
                 "source": "https://github.com/yardinternet/brave-hooks"
             },
-            "time": "2026-11-27T12:02:42+00:00"
+            "time": "2026-11-30T13:54:20+00:00"
         },
         {
             "name": "yard/config-expander",
