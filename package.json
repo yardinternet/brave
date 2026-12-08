@@ -28,7 +28,7 @@
 		"@yardinternet/eslint-config": "^1.3.3",
 		"@yardinternet/prettier-config": "^2.1.1",
 		"@yardinternet/stylelint-config": "^1.1.10",
-		"@yardinternet/toolkit": "^3.0.9",
+		"@yardinternet/toolkit": "^3.0.11",
 		"@yardinternet/vite-config": "^2.0.7",
 		"tailwindcss": "^4.3.2",
 		"vite": "^8.3.3"
