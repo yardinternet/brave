@@ -21,19 +21,27 @@ class Assets
 		])->toHtml();
 	}
 
-	#[Action('admin_head')]
-	public function registerBlockEditorAssets()
+	#[Action('enqueue_block_editor_assets')]
+	public function registerBlockEditorDependencies(): void
 	{
-		if (! get_current_screen()?->is_block_editor()) {
-			return;
-		}
-
 		$dependencies = json_decode(Vite::content('editor.deps.json'));
 
 		foreach ($dependencies as $dependency) {
 			if (! wp_script_is($dependency)) {
 				wp_enqueue_script($dependency);
 			}
+		}
+	}
+
+	/**
+	 * After core's import map (priority 9): browsers that don't merge import maps,
+	 * like Safari, ignore one printed after a module or modulepreload.
+	 */
+	#[Action('admin_print_footer_scripts', 20)]
+	public function registerBlockEditorAssets(): void
+	{
+		if (! get_current_screen()?->is_block_editor()) {
+			return;
 		}
 
 		Vite::useHotFile(get_parent_theme_file_path('public/hot'));
