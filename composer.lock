@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "bonny/wordpress-simple-history",
-            "version": "5.37.1",
+            "version": "5.38.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bonny/WordPress-Simple-History.git",
-                "reference": "80496fac30579c787c9dcaed84c53e18fcd1327e"
+                "reference": "978a57611cfe5e79d42869a89e53d677149bc765"
             },
             "dist": {
                 "type": "zip",
                 "url": "https://downloads.wordpress.org/plugin/simple-history.zip",
-                "reference": "80496fac30579c787c9dcaed84c53e18fcd1327e"
+                "reference": "978a57611cfe5e79d42869a89e53d677149bc765"
             },
             "require": {
                 "jfcherng/php-diff": "^6.16",
@@ -95,7 +95,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-01T06:01:30+00:00"
+            "time": "2026-12-06T17:18:48+00:00"
         },
         {
             "name": "bordoni/phpass",
