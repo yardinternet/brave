@@ -186,7 +186,7 @@ importers:
         version: 1.0.2
       '@yardinternet/gutenberg-components':
         specifier: ^1.4.2
-        version: 1.5.0
+        version: 1.6.0
     devDependencies:
       '@yardinternet/eslint-config':
         specifier: ^1.3.3
@@ -1630,8 +1630,8 @@ packages:
   '@yardinternet/gutenberg-block-restrictions@1.0.2':
     resolution: {integrity: sha512-nJmH12WeDX9M9go+T+N04PrnHItOXlAw976/Yt9l2oQ6kUejo1nLktYkC0XRng8xq3VexYq97E6DhBJS6vEhtg==, tarball: https://npm.pkg.github.com/download/@yardinternet/gutenberg-block-restrictions/1.0.2/be6778a4953e5d3a16b31f5ea7efe0793288b3c2}
 
-  '@yardinternet/gutenberg-components@1.5.0':
-    resolution: {integrity: sha512-RV0eNc2GvhhACpAjt1ZL8M74nMFQEz7PtfPfSp439WALUVWNAgkCN2UrCJx7WQSbpZD7RH9hYUpzGhdab7qJ4w==, tarball: https://npm.pkg.github.com/download/@yardinternet/gutenberg-components/1.5.0/f31fe5d1c6c0ccb62367db28fa8b9f85eb79940f}
+  '@yardinternet/gutenberg-components@1.6.0':
+    resolution: {integrity: sha512-pUBuojjVbkt2ddFwnRD4IJ/2bp7Lga0Ep8X7dQCWygORRTw27xTH3jBPkzXH8devVvvWOgmTMsLGsXH7bvMFZw==, tarball: https://npm.pkg.github.com/download/@yardinternet/gutenberg-components/1.6.0/b1369bdab5d550d226ffdb8019ebdace4a2336a3}
 
   '@yardinternet/gutenberg-hooks@1.1.0':
     resolution: {integrity: sha512-F8SgP9aU/+FHHyLlmu9GSe0bTgtKLF9ipESjOPxxhHlLmHOR/AqU68kkdM1I7n/AuQoVvr1YJ7slOmsAkRnbAA==, tarball: https://npm.pkg.github.com/download/@yardinternet/gutenberg-hooks/1.1.0/b8976fab644b8b6d2f2a236cbc8af6ef1113fb6e}
@@ -5606,7 +5606,7 @@ snapshots:
 
   '@yardinternet/gutenberg-block-restrictions@1.0.2': {}
 
-  '@yardinternet/gutenberg-components@1.5.0':
+  '@yardinternet/gutenberg-components@1.6.0':
     dependencies:
       '@yardinternet/gutenberg-hooks': 1.1.0
 

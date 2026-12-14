@@ -4338,16 +4338,16 @@
         },
         {
             "name": "johnbillion/user-switching",
-            "version": "1.12.3",
+            "version": "1.13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/johnbillion/user-switching.git",
-                "reference": "be398c3ee38e2ad5b7357f63839d89a820a30815"
+                "reference": "26d98ae69fb9cb9e6ff73aa807590a36f70708fc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/johnbillion/user-switching/zipball/be398c3ee38e2ad5b7357f63839d89a820a30815",
-                "reference": "be398c3ee38e2ad5b7357f63839d89a820a30815",
+                "url": "https://api.github.com/repos/johnbillion/user-switching/zipball/26d98ae69fb9cb9e6ff73aa807590a36f70708fc",
+                "reference": "26d98ae69fb9cb9e6ff73aa807590a36f70708fc",
                 "shasum": ""
             },
             "require": {
@@ -4357,7 +4357,7 @@
             "require-dev": {
                 "johnbillion/plugin-infrastructure": "2.9.6",
                 "johnbillion/wp-compat": "2.0.1",
-                "php-stubs/wordpress-stubs": "7.1.0",
+                "php-stubs/wordpress-stubs": "7.2.0",
                 "phpcompatibility/phpcompatibility-wp": "2.1.8",
                 "phpstan/phpstan": "2.1.33",
                 "phpstan/phpstan-phpunit": "2.0.11",
@@ -4393,7 +4393,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-28T00:41:29+00:00"
+            "time": "2026-12-08T20:43:18+00:00"
         },
         {
             "name": "johnbillion/wp-crontrol",
@@ -5827,16 +5827,16 @@
         },
         {
             "name": "plugin/yard-gutenberg",
-            "version": "v1.11.0",
+            "version": "v1.12.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yardinternet/plugin-yard-gutenberg.git",
-                "reference": "62f8aefbc6fe648d459b5f8a434bb9aad292ec4e"
+                "reference": "8900a9c69e4b5d11ccd33fc74a39a27cce41dcda"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yardinternet/plugin-yard-gutenberg/zipball/62f8aefbc6fe648d459b5f8a434bb9aad292ec4e",
-                "reference": "62f8aefbc6fe648d459b5f8a434bb9aad292ec4e",
+                "url": "https://api.github.com/repos/yardinternet/plugin-yard-gutenberg/zipball/8900a9c69e4b5d11ccd33fc74a39a27cce41dcda",
+                "reference": "8900a9c69e4b5d11ccd33fc74a39a27cce41dcda",
                 "shasum": ""
             },
             "require": {
@@ -5866,9 +5866,9 @@
             "description": "A collection of blocks for the WordPress Gutenberg editor.",
             "support": {
                 "issues": "https://github.com/yardinternet/plugin-yard-gutenberg/issues",
-                "source": "https://github.com/yardinternet/plugin-yard-gutenberg/tree/v1.11.0"
+                "source": "https://github.com/yardinternet/plugin-yard-gutenberg/tree/v1.12.0"
             },
-            "time": "2026-11-05T10:19:02+00:00"
+            "time": "2026-12-08T09:27:47+00:00"
         },
         {
             "name": "psr/clock",
