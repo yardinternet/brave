@@ -12352,15 +12352,15 @@
         },
         {
             "name": "wp-plugin/imagify",
-            "version": "2.3.5",
+            "version": "2.3.6",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/imagify/",
-                "reference": "tags/2.3.5"
+                "reference": "tags/2.3.6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/imagify.2.3.5.zip"
+                "url": "https://downloads.wordpress.org/plugin/imagify.2.3.6.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -12379,7 +12379,7 @@
                 "issues": "https://wordpress.org/support/plugin/imagify",
                 "source": "https://plugins.svn.wordpress.org/imagify"
             },
-            "time": "2026-11-05T15:17:15+00:00"
+            "time": "2026-12-16T15:20:36+00:00"
         },
         {
             "name": "wp-plugin/relay",
@@ -12414,15 +12414,15 @@
         },
         {
             "name": "wp-plugin/wp-seopress",
-            "version": "10.5",
+            "version": "10.5.1",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/wp-seopress/",
-                "reference": "tags/10.5"
+                "reference": "tags/10.5.1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/wp-seopress.10.5.zip"
+                "url": "https://downloads.wordpress.org/plugin/wp-seopress.10.5.1.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -12441,7 +12441,7 @@
                 "issues": "https://wordpress.org/support/plugin/wp-seopress",
                 "source": "https://plugins.svn.wordpress.org/wp-seopress"
             },
-            "time": "2026-12-15T13:35:20+00:00"
+            "time": "2026-12-16T13:45:31+00:00"
         },
         {
             "name": "wp-plugin/yard-warden",
