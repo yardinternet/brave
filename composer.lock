@@ -4333,16 +4333,16 @@
         },
         {
             "name": "johnbillion/user-switching",
-            "version": "1.13.0",
+            "version": "1.13.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/johnbillion/user-switching.git",
-                "reference": "26d98ae69fb9cb9e6ff73aa807590a36f70708fc"
+                "reference": "a6573a9cccf5e2dde2a862151fa1ea7fa21ce8c6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/johnbillion/user-switching/zipball/26d98ae69fb9cb9e6ff73aa807590a36f70708fc",
-                "reference": "26d98ae69fb9cb9e6ff73aa807590a36f70708fc",
+                "url": "https://api.github.com/repos/johnbillion/user-switching/zipball/a6573a9cccf5e2dde2a862151fa1ea7fa21ce8c6",
+                "reference": "a6573a9cccf5e2dde2a862151fa1ea7fa21ce8c6",
                 "shasum": ""
             },
             "require": {
@@ -4350,7 +4350,7 @@
                 "php": ">=7.4"
             },
             "require-dev": {
-                "johnbillion/plugin-infrastructure": "2.9.6",
+                "johnbillion/plugin-infrastructure": "4.0.0",
                 "johnbillion/wp-compat": "2.0.1",
                 "php-stubs/wordpress-stubs": "7.2.0",
                 "phpcompatibility/phpcompatibility-wp": "2.1.8",
@@ -4358,7 +4358,8 @@
                 "phpstan/phpstan-phpunit": "2.0.11",
                 "swissspidy/phpstan-no-private": "1.0.0",
                 "szepeviktor/phpstan-wordpress": "2.0.4",
-                "wp-coding-standards/wpcs": "3.4.1"
+                "wp-coding-standards/wpcs": "3.4.1",
+                "wp-phpunit/wp-phpunit": "7.2.0"
             },
             "type": "wordpress-plugin",
             "extra": {
@@ -4388,7 +4389,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-08T20:43:18+00:00"
+            "time": "2026-12-15T11:38:09+00:00"
         },
         {
             "name": "johnbillion/wp-crontrol",
@@ -5136,16 +5137,16 @@
         },
         {
             "name": "nesbot/carbon",
-            "version": "3.16.0",
+            "version": "3.16.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CarbonPHP/carbon.git",
-                "reference": "17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c"
+                "reference": "c4507bf22f272f3d632e77322a5e17a86f1de766"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c",
-                "reference": "17cc63d03fd9ccef4e72e5c6f9bfe884f3d3467c",
+                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/c4507bf22f272f3d632e77322a5e17a86f1de766",
+                "reference": "c4507bf22f272f3d632e77322a5e17a86f1de766",
                 "shasum": ""
             },
             "require": {
@@ -5234,7 +5235,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2026-12-17T21:43:21+00:00"
+            "time": "2026-12-21T21:25:25+00:00"
         },
         {
             "name": "nikic/php-parser",
@@ -6998,16 +6999,16 @@
         },
         {
             "name": "sentry/sentry",
-            "version": "4.38.0",
+            "version": "4.40.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/getsentry/sentry-php.git",
-                "reference": "9e5f09ccb8f741dde2717f48b1c6df820f95b7c5"
+                "reference": "39f08352d655c63072cbac93ae6388c429107d89"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/getsentry/sentry-php/zipball/9e5f09ccb8f741dde2717f48b1c6df820f95b7c5",
-                "reference": "9e5f09ccb8f741dde2717f48b1c6df820f95b7c5",
+                "url": "https://api.github.com/repos/getsentry/sentry-php/zipball/39f08352d655c63072cbac93ae6388c429107d89",
+                "reference": "39f08352d655c63072cbac93ae6388c429107d89",
                 "shasum": ""
             },
             "require": {
@@ -7079,7 +7080,7 @@
             ],
             "support": {
                 "issues": "https://github.com/getsentry/sentry-php/issues",
-                "source": "https://github.com/getsentry/sentry-php/tree/4.38.0"
+                "source": "https://github.com/getsentry/sentry-php/tree/4.40.0"
             },
             "funding": [
                 {
@@ -7091,27 +7092,27 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-11-19T10:49:48+00:00"
+            "time": "2026-12-09T14:25:12+00:00"
         },
         {
             "name": "sentry/sentry-laravel",
-            "version": "4.31.0",
+            "version": "4.32.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/getsentry/sentry-laravel.git",
-                "reference": "f40666aad6261a7cbc94bca061b3514ba09eeaa1"
+                "reference": "6cf9bf5def8426442a8ec215b138687eee4654eb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/getsentry/sentry-laravel/zipball/f40666aad6261a7cbc94bca061b3514ba09eeaa1",
-                "reference": "f40666aad6261a7cbc94bca061b3514ba09eeaa1",
+                "url": "https://api.github.com/repos/getsentry/sentry-laravel/zipball/6cf9bf5def8426442a8ec215b138687eee4654eb",
+                "reference": "6cf9bf5def8426442a8ec215b138687eee4654eb",
                 "shasum": ""
             },
             "require": {
                 "illuminate/support": "^6.0 | ^7.0 | ^8.0 | ^9.0 | ^10.0 | ^11.0 | ^12.0 | ^13.0",
                 "nyholm/psr7": "^1.0",
                 "php": "^7.2 | ^8.0",
-                "sentry/sentry": "^4.38.0",
+                "sentry/sentry": "^4.40.0",
                 "symfony/psr-http-message-bridge": "^1.0 | ^2.0 | ^6.0 | ^7.0 | ^8.0"
             },
             "require-dev": {
@@ -7171,7 +7172,7 @@
             ],
             "support": {
                 "issues": "https://github.com/getsentry/sentry-laravel/issues",
-                "source": "https://github.com/getsentry/sentry-laravel/tree/4.31.0"
+                "source": "https://github.com/getsentry/sentry-laravel/tree/4.32.0"
             },
             "funding": [
                 {
@@ -7183,7 +7184,7 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-11-19T14:23:20+00:00"
+            "time": "2026-12-17T16:09:17+00:00"
         },
         {
             "name": "spatie/backtrace",
@@ -9781,16 +9782,16 @@
         },
         {
             "name": "symfony/psr-http-message-bridge",
-            "version": "v8.2.0",
+            "version": "v8.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/psr-http-message-bridge.git",
-                "reference": "3d6c3785ee0aa498f6d912f1af7cf48fd978705b"
+                "reference": "dc389b90bf40d300bfea0298e36cb851f38ee5e5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/psr-http-message-bridge/zipball/3d6c3785ee0aa498f6d912f1af7cf48fd978705b",
-                "reference": "3d6c3785ee0aa498f6d912f1af7cf48fd978705b",
+                "url": "https://api.github.com/repos/symfony/psr-http-message-bridge/zipball/dc389b90bf40d300bfea0298e36cb851f38ee5e5",
+                "reference": "dc389b90bf40d300bfea0298e36cb851f38ee5e5",
                 "shasum": ""
             },
             "require": {
@@ -9844,7 +9845,7 @@
                 "psr-7"
             ],
             "support": {
-                "source": "https://github.com/symfony/psr-http-message-bridge/tree/v8.2.0"
+                "source": "https://github.com/symfony/psr-http-message-bridge/tree/v8.2.2"
             },
             "funding": [
                 {
@@ -9864,7 +9865,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-24T14:12:36+00:00"
+            "time": "2026-12-15T18:49:40+00:00"
         },
         {
             "name": "symfony/routing",
@@ -12411,15 +12412,15 @@
         },
         {
             "name": "wp-plugin/wp-seopress",
-            "version": "10.5.1",
+            "version": "10.5.2",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/wp-seopress/",
-                "reference": "tags/10.5.1"
+                "reference": "tags/10.5.2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/wp-seopress.10.5.1.zip"
+                "url": "https://downloads.wordpress.org/plugin/wp-seopress.10.5.2.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -12438,7 +12439,7 @@
                 "issues": "https://wordpress.org/support/plugin/wp-seopress",
                 "source": "https://plugins.svn.wordpress.org/wp-seopress"
             },
-            "time": "2026-12-16T13:45:31+00:00"
+            "time": "2026-12-18T15:25:35+00:00"
         },
         {
             "name": "wp-plugin/yard-warden",
@@ -12659,16 +12660,16 @@
         },
         {
             "name": "yard/brave-hooks",
-            "version": "v3.7.2",
+            "version": "v3.7.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yardinternet/brave-hooks.git",
-                "reference": "1c72683680b27a4236447ad2ada5d343e35cd506"
+                "reference": "b2c025749bfbed30a1ac02a30eef594c50b15139"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yardinternet/brave-hooks/zipball/1c72683680b27a4236447ad2ada5d343e35cd506",
-                "reference": "1c72683680b27a4236447ad2ada5d343e35cd506",
+                "url": "https://api.github.com/repos/yardinternet/brave-hooks/zipball/b2c025749bfbed30a1ac02a30eef594c50b15139",
+                "reference": "b2c025749bfbed30a1ac02a30eef594c50b15139",
                 "shasum": ""
             },
             "require": {
@@ -12714,7 +12715,7 @@
                 "issues": "https://github.com/yardinternet/brave-hooks/issues",
                 "source": "https://github.com/yardinternet/brave-hooks"
             },
-            "time": "2026-12-14T14:59:43+00:00"
+            "time": "2026-12-17T09:03:21+00:00"
         },
         {
             "name": "yard/config-expander",
@@ -13364,16 +13365,16 @@
     "packages-dev": [
         {
             "name": "captainhook/captainhook",
-            "version": "5.29.3",
+            "version": "5.29.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/captainhook-git/captainhook.git",
-                "reference": "a0221590e67b81be481ef91a0ff67ffb58bb7667"
+                "reference": "a4552a5dc3be19e6de1bd79507f961cc35993df6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/captainhook-git/captainhook/zipball/a0221590e67b81be481ef91a0ff67ffb58bb7667",
-                "reference": "a0221590e67b81be481ef91a0ff67ffb58bb7667",
+                "url": "https://api.github.com/repos/captainhook-git/captainhook/zipball/a4552a5dc3be19e6de1bd79507f961cc35993df6",
+                "reference": "a4552a5dc3be19e6de1bd79507f961cc35993df6",
                 "shasum": ""
             },
             "require": {
@@ -13436,7 +13437,7 @@
             ],
             "support": {
                 "issues": "https://github.com/captainhook-git/captainhook/issues",
-                "source": "https://github.com/captainhook-git/captainhook/tree/5.29.3"
+                "source": "https://github.com/captainhook-git/captainhook/tree/5.29.4"
             },
             "funding": [
                 {
@@ -13444,7 +13445,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-12T19:51:56+00:00"
+            "time": "2026-12-16T19:18:32+00:00"
         },
         {
             "name": "captainhook/hook-installer",
@@ -14935,16 +14936,16 @@
         },
         {
             "name": "symfony/filesystem",
-            "version": "v8.2.0",
+            "version": "v8.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/filesystem.git",
-                "reference": "3225b1890286c7f8f1b48aac013e8762b97679e7"
+                "reference": "600ad97ef5c2c8eebc200f0e962b049b1a1df43a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/filesystem/zipball/3225b1890286c7f8f1b48aac013e8762b97679e7",
-                "reference": "3225b1890286c7f8f1b48aac013e8762b97679e7",
+                "url": "https://api.github.com/repos/symfony/filesystem/zipball/600ad97ef5c2c8eebc200f0e962b049b1a1df43a",
+                "reference": "600ad97ef5c2c8eebc200f0e962b049b1a1df43a",
                 "shasum": ""
             },
             "require": {
@@ -14982,7 +14983,7 @@
             "description": "Provides basic utilities for the filesystem",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/filesystem/tree/v8.2.0"
+                "source": "https://github.com/symfony/filesystem/tree/v8.2.2"
             },
             "funding": [
                 {
@@ -15002,7 +15003,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-27T13:28:56+00:00"
+            "time": "2026-12-15T14:03:18+00:00"
         },
         {
             "name": "symfony/polyfill-php81",
@@ -15283,16 +15284,16 @@
         },
         {
             "name": "yard/lando-brave",
-            "version": "v2.0.0",
+            "version": "v2.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yardinternet/lando-brave.git",
-                "reference": "317d4dc5a1edc09683bb67cdcba82a4f368dc9ee"
+                "reference": "e4b2cfdcbeeafa1b726a25d84f7af31053cb000b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yardinternet/lando-brave/zipball/317d4dc5a1edc09683bb67cdcba82a4f368dc9ee",
-                "reference": "317d4dc5a1edc09683bb67cdcba82a4f368dc9ee",
+                "url": "https://api.github.com/repos/yardinternet/lando-brave/zipball/e4b2cfdcbeeafa1b726a25d84f7af31053cb000b",
+                "reference": "e4b2cfdcbeeafa1b726a25d84f7af31053cb000b",
                 "shasum": ""
             },
             "type": "package",
@@ -15300,15 +15301,15 @@
             "license": [
                 "EUPL-1.2"
             ],
-            "description": "Baseline Lando file for Brave projects",
+            "description": "Baseline Lando file for Brave and Fusion projects",
             "keywords": [
                 "dev"
             ],
             "support": {
                 "issues": "https://github.com/yardinternet/lando-brave/issues",
-                "source": "https://github.com/yardinternet/lando-brave/tree/v2.0.0"
+                "source": "https://github.com/yardinternet/lando-brave/tree/v2.1.0"
             },
-            "time": "2026-10-08T11:36:16+00:00"
+            "time": "2026-12-18T09:42:04+00:00"
         },
         {
             "name": "yard/php-cs-fixer-rules",
