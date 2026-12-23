@@ -12288,15 +12288,15 @@
         },
         {
             "name": "wp-plugin/cookie-law-info",
-            "version": "3.6.0",
+            "version": "3.6.1",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/cookie-law-info/",
-                "reference": "tags/3.6.0"
+                "reference": "tags/3.6.1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/cookie-law-info.3.6.0.zip"
+                "url": "https://downloads.wordpress.org/plugin/cookie-law-info.3.6.1.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -12315,7 +12315,7 @@
                 "issues": "https://wordpress.org/support/plugin/cookie-law-info",
                 "source": "https://plugins.svn.wordpress.org/cookie-law-info"
             },
-            "time": "2026-12-07T08:05:22+00:00"
+            "time": "2026-12-23T06:50:34+00:00"
         },
         {
             "name": "wp-plugin/gravity-forms-zero-spam",
